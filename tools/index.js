@@ -39,12 +39,18 @@ function loadFile(filePath) {
  * @param {*} patterns 文件匹配
  * @returns
  */
+// 各目录生成 index.js 时需要排除的子目录（不显示在侧边栏，但文件保留）
+const ignoreMap = {
+  composition: ["ww/**", "zz/**"],
+};
+
 function getFileList(realPath, patterns) {
   // new URL("../funny", import.meta.url).pathname.substring(1)
   const baseDir = path.resolve(__dirname, realPath);
   // 获取所有文件路径
   const filePaths = globby.globbySync(patterns, {
     cwd: baseDir,
+    ignore: ignoreMap[path.basename(realPath)] ?? [],
   });
 
   return { filePaths, baseDir };
@@ -127,6 +133,7 @@ function setMdFile(realPath) {
   "pronunciation",
   "composition",
   "education",
+  "english_2",
 ].forEach((item) => {
   setMdFile(item);
 });

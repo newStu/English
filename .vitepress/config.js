@@ -1,6 +1,6 @@
 import { defineConfig } from "vitepress";
 import funny from "../funny/index";
-// import composition from "../composition/index";
+import composition from "../composition/index";
 import level1 from "../level1/index";
 import level2 from "../level2/index";
 import level3 from "../level3/index";
@@ -8,6 +8,7 @@ import pronunciation from "../pronunciation/index";
 import grammar from "../grammar/index";
 import readwrite from "../readwrite/index";
 import education from "../education/index";
+import english2 from "../english_2/index";
 import { socialLinks } from "./common";
 export default defineConfig({
   // 站点级选项
@@ -56,22 +57,26 @@ export default defineConfig({
         text: "Grammar",
         link: "/grammar/",
       },
+     // {
+     //   text: "Read Write",
+     //   link: "/readwrite/",
+     //  },
+     // {
+     //   text: "Pronunciation",
+     //   link: "/pronunciation/",
+     // },
       {
-        text: "Read Write",
-        link: "/readwrite/",
+         text: "English_2",
+         link: "/english_2/",
       },
       {
-        text: "Pronunciation",
-        link: "/pronunciation/",
-      },
+         text: "Composition",
+         link: "/composition/",
+       },
       {
         text: "Funny English",
         link: "/funny/",
       },
-      // {
-      //   text: "Composition",
-      //   link: "/composition",
-      // },
       {
         text: "Education",
         link: "/education",
@@ -85,8 +90,9 @@ export default defineConfig({
       "/readwrite/": readwrite,
       "/pronunciation/": pronunciation,
       "/funny/": funny,
-      // "/composition/": composition,
+      "/composition/": composition,
       "/education/": education,
+      "/english_2/": english2,
     },
     sidebarDepth: 3,
     footer: {

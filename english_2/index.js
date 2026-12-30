@@ -7,7 +7,7 @@ export default [
         "link": "/english_2/past_exam/202410.md"
       },
       {
-        "text": "202504 真题",
+        "text": "202510 真题",
         "link": "/english_2/past_exam/202504.md"
       },
       {
